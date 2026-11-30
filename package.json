@@ -12,12 +12,12 @@
     "format": "biome format --write ./src"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@tailwindcss/vite": "^4.3.5",
     "@types/pako": "^3.0.0",
     "tailwindcss": "^4.3.3",
     "typescript": "~7.0.2",
-    "vite": "^8.3.8"
+    "vite": "^8.4.0"
   },
   "dependencies": {
     "@fontsource-variable/m-plus-2": "^5.3.1",
